@@ -1,4 +1,4 @@
 # C-exercises2
-LISTA DE EXERCICIOS DE C++, segundo trimestre 
-LISTA FINALIZADA e entregue 22/11.
+LISTA 2 DE EXERCICIOS DE C++, segundo trimestre 
+
 
